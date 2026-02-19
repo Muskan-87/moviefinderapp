@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Search App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>🎬 Movie Explorer</h1>
+    <p>Search Bollywood • Tollywood • Hollywood</p>
+
+    <div class="search-box">
+        <input type="text" id="movieInput" placeholder="Search movie...">
+        <button onclick="searchMovie()">Search</button>
+    </div>
+</div>
+
+<p id="loading">Loading...</p>
+<p id="error"></p>
+
+<!-- MOVIE LIST -->
+<div id="movieList" class="movie-list"></div>
+
+<!-- MOVIE DETAILS -->
+<div id="movieDetails"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
